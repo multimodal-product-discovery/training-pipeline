@@ -1,0 +1,10 @@
+[project]
+name = "training-pipeline"
+version = "0.1.0"
+description = "Machine learning training pipelines for multimodal product discovery"
+requires-python = ">=3.11"
+
+dependencies = [
+    "torch",
+    "numpy",
+]

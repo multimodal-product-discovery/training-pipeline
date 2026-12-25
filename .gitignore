@@ -221,3 +221,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ML datasets and artifacts
+/data/
+/artifacts/
+/checkpoints/
+/mlruns/
+
+# Model weights
+*.pt
+*.pth
+*.safetensors
+
+# macOS
+.DS_Store
